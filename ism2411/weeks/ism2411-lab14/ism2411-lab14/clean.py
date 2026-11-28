@@ -13,9 +13,9 @@ if __name__ == "__main__":
     df = pd.read_csv(INPUT_FILE)
 
     # Data quality issues observed in the raw data:
-    # - Customer ID has 362 missing values (7.54%).
-    # - Region has 111 missing values (2.31%).
-    # - Quantity Sold has 94 missing values (1.96%).
+    # - Customer ID has 362 missing values 7.54% of total
+    # - Region has 111 missing values 2.31% of total
+    # - Quantity Sold has 94 missing values 1.96% of total
     # - Unit Price is read as a string because values include "$"; it should be numeric.
     # - Order Date is read as a string and includes inconsistent date formats and "TBD".
     print("Original data:")
