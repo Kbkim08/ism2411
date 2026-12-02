@@ -5,7 +5,7 @@ import pandas as pd
 
 LAB_FOLDER = Path(__file__).resolve().parent
 INPUT_FILE = LAB_FOLDER / "data" / "messy_sales.csv"
-OUTPUT_FILE = LAB_FOLDER / "data" / "clean_sales.csv"
+OUTPUT_FILE = LAB_FOLDER / "data" / "cleaned_sales.csv"
 
 
 if __name__ == "__main__":
@@ -30,7 +30,7 @@ if __name__ == "__main__":
 
     # Exercise 3
     print("\nShape before handling missing values:", df.shape)
-    # Keep these orders while marking unavailable category/customer details without guessing values.
+    # Keep these orders while marking unavailable category details without guessing values.
     df["region"] = df["region"].fillna("Unknown")
     df["customer_id"] = df["customer_id"].fillna("Unknown")
     df["quantity_sold"] = pd.to_numeric(df["quantity_sold"], errors="coerce")

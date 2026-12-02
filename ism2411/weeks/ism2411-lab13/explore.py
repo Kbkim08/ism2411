@@ -1,8 +1,13 @@
 # ISM2411 Lab 13 — First DataFrame — Retail Sales Explorer
 
 # Exercise 1
+from pathlib import Path
+
 import pandas as pd
-df = pd.read_csv('data/retail_sales.csv')
+
+lab_dir = Path(__file__).resolve().parent
+data_dir = lab_dir / 'data'
+df = pd.read_csv(data_dir / 'retail_sales.csv')
 
 print(df.head())
 print(df.shape)
@@ -48,7 +53,7 @@ print(subset.shape)
 
 # Exercise 8
 
-df.to_csv('data/explored.csv', index = False)
+df.to_csv(data_dir / 'explored.csv', index = False)
 
 
 # Assessment
